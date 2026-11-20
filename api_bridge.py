@@ -593,4 +593,4 @@ async def websocket_endpoint(websocket: WebSocket):
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run("api_bridge:app", host="0.0.0.0", port=settings.api_port, reload=True)
+    uvicorn.run("api_bridge:app", host="127.0.0.1", port=settings.api_port, reload=True)
