@@ -5,7 +5,7 @@
     BackendPort  = 10942
     FrontendPort = 10943
     HealthPath   = '/health'
-    WebRoot      = '.'
+    WebRoot      = 'ui'
     Backend = @{
         Kind       = 'module-serve'
         Module     = 'ednaficator'
